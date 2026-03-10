@@ -1,0 +1,15 @@
+venv/
+env/
+sign/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.lib
+*.exe
+*.zip
+*.tar
+*.gz
+*.h5
+*.ckpt
